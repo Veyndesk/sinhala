@@ -1,0 +1,14 @@
+# Sinhala Tools by Veyndesk
+
+> Free, ad-free Sinhala language tools that run entirely in the browser. Nothing is uploaded.
+> Site: https://veyndesk.github.io/sinhala/  ·  Publisher: Veyndesk (https://veyndesk.github.io/)
+
+## Tools
+- [Singlish to Sinhala converter](https://veyndesk.github.io/sinhala/): type Sinhala with English letters (phonetic "Singlish") and get Sinhala Unicode live. Keys: dh=ද, d=ඩ, th=ත, t=ට, x=ං (bindu), consonant+r = rakaransaya (kra → ක්‍ර), consonant+y = yansaya (dhyaa → ද්‍යා), {text} stays English. Example: kohomadha → කොහොමද, shrii laxkaava → ශ්‍රී ලංකාව.
+- [Sinhala keyboard online](https://veyndesk.github.io/sinhala/sinhala-keyboard/): on-screen keyboard; tap a consonant then a vowel sign (ක + ා = කා).
+- [FM Abhaya to Unicode converter](https://veyndesk.github.io/sinhala/fm-to-unicode/): converts legacy FM-font text (e.g. "isxy,") to Unicode Sinhala (සිංහල).
+- [Sinhala to Singlish converter](https://veyndesk.github.io/sinhala/sinhala-to-singlish/): romanizes Sinhala Unicode using the same key map (කොහොමද → kohomadha).
+- [Sinhala word counter](https://veyndesk.github.io/sinhala/word-counter/): counts words, Sinhala letters (grapheme-aware: කෝ = 1 letter), characters, sentences and reading time.
+
+## Related
+- [Location tools by Veyndesk](https://veyndesk.github.io/Locationtracker/tools/): where am I, ZIP/postal code, IP address, compass & Qibla, share location, land area calculator in perches/acres.
