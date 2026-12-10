@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sinhala Word Counter – Count Sinhala Words &amp; Letters Online</title>
+<meta name="description" content="Count Sinhala words, letters, characters and sentences as you type. Counts Sinhala letters correctly, not just code points. Free, live and private.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://veyndesk.github.io/sinhala/word-counter/">
+<link rel="alternate" hreflang="en" href="https://veyndesk.github.io/sinhala/word-counter/"><link rel="alternate" hreflang="si" href="https://veyndesk.github.io/sinhala/word-counter/"><link rel="alternate" hreflang="x-default" href="https://veyndesk.github.io/sinhala/word-counter/">
+<meta name="theme-color" content="#f5f6f8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b0d12" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Veyndesk">
+<meta property="og:title" content="Sinhala Word Counter – Count Sinhala Words &amp; Letters Online"><meta property="og:description" content="Count Sinhala words, letters, characters and sentences as you type. Counts Sinhala letters correctly, not just code points. Free, live and private.">
+<meta property="og:url" content="https://veyndesk.github.io/sinhala/word-counter/"><meta property="og:image" content="https://veyndesk.github.io/sinhala/og-image.png"><meta property="og:locale" content="en_US"><meta property="og:locale:alternate" content="si_LK">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="preload" href="../vendor/fonts/noto-sans-sinhala-sinhala-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/tools.css">
+<style>
+@font-face{font-family:"Noto Sans Sinhala";font-weight:400;font-display:swap;src:url(../vendor/fonts/noto-sans-sinhala-sinhala-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Noto Sans Sinhala";font-weight:700;font-display:swap;src:url(../vendor/fonts/noto-sans-sinhala-sinhala-700-normal.woff2) format("woff2")}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Sinhala","Iskoola Pota",sans-serif}
+.si{font-family:"Noto Sans Sinhala","Iskoola Pota","Nirmala UI",sans-serif}
+textarea{font:inherit;font-size:18px;line-height:1.7;width:100%;min-height:150px;padding:14px;border:1px solid var(--border);border-radius:14px;background:var(--surface-2);color:var(--text);resize:vertical}
+textarea:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.out{font-size:clamp(20px,4.6vw,26px);line-height:1.75;min-height:120px;white-space:pre-wrap;overflow-wrap:anywhere;padding:14px;border-radius:14px;background:var(--surface);border:1px dashed var(--border)}
+.out:empty::before{content:attr(data-empty);color:var(--muted);font-size:16px}
+.answer{border-left:4px solid var(--accent);background:var(--surface);border-radius:12px;padding:14px 16px;box-shadow:var(--shadow)}
+.answer p{margin:0}
+.map-table{width:100%;border-collapse:collapse;font-size:15px}
+.map-table th,.map-table td{padding:8px 10px;border-bottom:1px solid var(--border);text-align:left}
+.map-table th{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.map-table td.si{font-size:22px}
+.map-table code{font-size:14px}
+.tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.cols{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}
+.updated{font-size:13px;color:var(--muted);margin:6px 0 0}
+.nums{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(140px,1fr))}.num{background:var(--surface-2);border-radius:12px;padding:12px}.num b{display:block;font-size:28px;letter-spacing:-.02em}.num span{font-size:13px;color:var(--muted)}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "@id": "https://veyndesk.github.io/sinhala/word-counter/#app", "name": "Sinhala word counter", "alternateName": ["Sinhala character counter", "සිංහල වචන ගණනය"], "url": "https://veyndesk.github.io/sinhala/word-counter/", "description": "Count Sinhala words, letters, characters and sentences as you type. Counts Sinhala letters correctly, not just code points. Free, live and private.", "inLanguage": ["si", "en"], "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (web browser)", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "dateModified": "2026-12-10", "featureList": ["Live word, letter, character and sentence counts", "Grapheme-aware Sinhala letter count", "Separate Sinhala and English word counts", "Reading time"], "publisher": {"@type": "Organization", "name": "Veyndesk", "url": "https://veyndesk.github.io/", "sameAs": ["https://github.com/veyndesk"]}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Sinhala Tools", "item": "https://veyndesk.github.io/sinhala/"}, {"@type": "ListItem", "position": 2, "name": "Sinhala word counter", "item": "https://veyndesk.github.io/sinhala/word-counter/"}]}, {"@type": "HowTo", "name": "How to use Sinhala word counter", "step": [{"@type": "HowToStep", "position": 1, "name": "Paste or type", "text": "Sinhala, English or a mix of both."}, {"@type": "HowToStep", "position": 2, "name": "Read the counts", "text": "Words, letters, characters, sentences and reading time update instantly."}, {"@type": "HowToStep", "position": 3, "name": "Copy the numbers", "text": "Tap Copy counts to paste them into a report or assignment."}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How are Sinhala letters counted?", "acceptedAnswer": {"@type": "Answer", "text": "A consonant with its vowel signs, like කෝ or ශ්‍රී, counts as one letter, as you would count by eye. The 'Characters' total counts every visible character including spaces."}}, {"@type": "Question", "name": "Does it count English words too?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It shows the total and splits it into Sinhala and English words."}}, {"@type": "Question", "name": "Is my text saved?", "acceptedAnswer": {"@type": "Answer", "text": "Only in your own browser, so it is still there if you reload. It is never uploaded."}}]}]}</script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#2f6bff"/><text x="16" y="22" text-anchor="middle" font-size="19" font-weight="700" fill="#fff" font-family="Noto Sans Sinhala, Iskoola Pota, sans-serif">සි</text></svg><span>Sinhala Tools<small>by Veyndesk</small></span></a>
+    <div class="spacer"></div>
+    <a class="btn small-btn" href="../#tools" aria-label="All Sinhala tools"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span>Tools</span></a>
+    <button class="icon-btn" id="themeBtn" aria-label="Toggle dark mode"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+  </div>
+</header>
+<main class="wrap">
+  <p class="crumbs"><a href="../">Sinhala Tools</a> › Sinhala word counter</p>
+  <div class="hero"><h1>Sinhala word counter <span class="si" style="color:var(--muted);font-weight:600">· වචන ගණනය</span></h1><p>Paste or type Sinhala (or mixed Sinhala and English) text. Counts update as you type.</p></div>
+  
+<div class="stack">
+  <div class="card">
+    <label class="label" for="in">Your text</label>
+    <textarea id="in" class="si" lang="si" style="margin-top:8px;min-height:200px" placeholder="මෙතන ඔබේ ලිපිය ඇලවීම හෝ ටයිප් කරන්න…"></textarea>
+    <div class="row" style="margin-top:10px"><button id="copyBtn">📋 Copy counts</button><button id="clearBtn">Clear</button></div>
+  </div>
+  <div class="nums" id="nums" aria-live="polite"></div>
+</div>
+  <section class="info" id="tools"><div class="answer"><p><b>Quick answer:</b> This Sinhala word counter counts words, Sinhala letters, characters and sentences live. It counts a Sinhala letter with its vowel sign, such as <span class="si">කෝ</span>, as one letter, the way a person reads it, instead of counting the separate Unicode code points.</p><p class="updated">Updated December 2026 · Free · Works offline once loaded · Nothing is uploaded</p></div><div><h2>How to use it</h2></div><div class="steps"><div class="card"><h3><b>1</b>Paste or type</h3><p>Sinhala, English or a mix of both.</p></div><div class="card"><h3><b>2</b>Read the counts</h3><p>Words, letters, characters, sentences and reading time update instantly.</p></div><div class="card"><h3><b>3</b>Copy the numbers</h3><p>Tap Copy counts to paste them into a report or assignment.</p></div></div><div class="card faq"><h2 style="font-size:18px;margin:0 0 14px">Frequently asked questions – නිතර අසන ප්‍රශ්න</h2><details><summary>How are Sinhala letters counted?</summary><p>A consonant with its vowel signs, like කෝ or ශ්‍රී, counts as one letter, as you would count by eye. The &#x27;Characters&#x27; total counts every visible character including spaces.</p></details><details><summary>Does it count English words too?</summary><p>Yes. It shows the total and splits it into Sinhala and English words.</p></details><details><summary>Is my text saved?</summary><p>Only in your own browser, so it is still there if you reload. It is never uploaded.</p></details></div><div><h2>More free Sinhala tools</h2></div><div class="tools"><a class="tool" href="../"><span class="ic si" aria-hidden="true">අ</span><div><b>Singlish to Sinhala</b><span>Type in English letters, get Sinhala Unicode as you type.</span></div></a><a class="tool" href="../sinhala-keyboard/"><span class="ic si" aria-hidden="true">⌨</span><div><b>Sinhala keyboard</b><span>Tap Sinhala letters on screen. No install, works on any device.</span></div></a><a class="tool" href="../fm-to-unicode/"><span class="ic si" aria-hidden="true">🔤</span><div><b>FM Abhaya to Unicode</b><span>Convert old FM / legacy font text into Unicode Sinhala.</span></div></a><a class="tool" href="../sinhala-to-singlish/"><span class="ic si" aria-hidden="true">Aa</span><div><b>Sinhala to Singlish</b><span>Turn Sinhala Unicode into English letters (romanize).</span></div></a><a class="tool" href="../word-counter/" aria-current="page"><span class="ic si" aria-hidden="true">#</span><div><b>Sinhala word counter</b><span>Count Sinhala words, letters, characters and sentences.</span></div></a><a class="tool" href="https://veyndesk.github.io/Locationtracker/tools/"><span class="ic si" aria-hidden="true">📍</span><div><b>Location tools</b><span>Where am I, ZIP code, compass &amp; Qibla, land area in perches.</span></div></a></div></section>
+</main>
+<footer>
+  <div class="wrap">
+    <span>© <span id="year"></span> <a href="https://veyndesk.github.io/">Veyndesk</a></span>
+    <a href="../">Sinhala Tools</a>
+    <a href="https://veyndesk.github.io/Locationtracker/tools/">Location tools</a>
+    <a href="https://github.com/veyndesk/sinhala" rel="noopener">Source on GitHub</a>
+    <span>Your text never leaves your device.</span>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="../assets/sinhala.js"></script>
+
+<script>
+
+const { $, copy, draft } = UI;
+const inp = $('in');
+const LABELS = [['words', 'Words – වචන'], ['sinhalaWords', 'Sinhala words'], ['englishWords', 'English words'], ['letters', 'Letters – අකුරු'],
+  ['characters', 'Characters'], ['charactersNoSpaces', 'Characters (no spaces)'], ['sentences', 'Sentences'], ['paragraphs', 'Paragraphs'], ['readingMin', 'Reading time (min)']];
+let last = {};
+function run() { last = SI.stats(inp.value); $('nums').innerHTML = LABELS.map(([k, l]) => '<div class="num"><b>' + last[k].toLocaleString() + '</b><span>' + l + '</span></div>').join(''); }
+draft('si-counter', inp); inp.addEventListener('input', run); run();
+$('copyBtn').addEventListener('click', () => copy(LABELS.map(([k, l]) => l + ': ' + last[k]).join('\n'), 'Counts'));
+$('clearBtn').addEventListener('click', () => { inp.value = ''; inp.dispatchEvent(new Event('input')); inp.focus(); });
+
+</script>
+</body>
+</html>
