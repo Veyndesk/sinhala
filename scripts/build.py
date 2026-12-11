@@ -21,7 +21,9 @@ TOOLS = [
     ("sinhala-to-singlish/", "Aa", "Sinhala to Singlish", "Turn Sinhala Unicode into English letters (romanize)."),
     ("word-counter/", "#", "Sinhala word counter", "Count Sinhala words, letters, characters and sentences."),
 ]
-SISTER = [("https://veyndesk.github.io/Locationtracker/tools/", "📍", "Location tools", "Where am I, ZIP code, compass & Qibla, land area in perches.")]
+SISTER = [("https://veyndesk.github.io/lk-calculators/", "🧮", "Sri Lanka calculators", "NIC birthday, salary and APIT, CEB bill, loan instalments."),
+          ("https://veyndesk.github.io/Locationtracker/tools/", "📍", "Location tools", "Where am I, ZIP code, compass & Qibla, land area in perches."),
+          ("https://veyndesk.github.io/device-test/", "✓", "Device tests", "Mic, webcam, speaker, keyboard, mouse and dead pixel tests.")]
 
 LOGO = ('<svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#2f6bff"/>'
         '<text x="16" y="22" text-anchor="middle" font-size="19" font-weight="700" fill="#fff" '
